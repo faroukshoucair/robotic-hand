@@ -44,7 +44,7 @@ BAUD_RATE = 115200
 
 # Calibrated constants
 OPEN_DEG   = {"thumb": 47, "index": 60, "middle": 45, "ring": 33, "pinky": 67}
-CLOSED_DEG = {"thumb": 134, "index": 217, "middle": 248, "ring": 238, "pinky": 220}
+CLOSED_DEG = {"thumb": 134, "index": 160, "middle": 200, "ring": 160, "pinky": 160}
 
 # 40% and below is considered "finger up"
 FINGER_UP_THRESHOLD = 15
