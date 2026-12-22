@@ -38,7 +38,7 @@ import serial
 
 
 # Send data to Arduino in the format: thumb,index,middle,ring,pinky\n
-SERIAL_PORT = "/dev/cu.usbmodem101"
+SERIAL_PORT = "/dev/cu.usbmodem1101"
 BAUD_RATE = 115200
 
 
