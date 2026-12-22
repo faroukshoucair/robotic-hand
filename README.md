@@ -3,7 +3,6 @@
 3D-printed robotic hand that copies your hand movements in real time using a webcam, and recognizes how many fingers you're holding up.
 
 ## Demo
-## Project Demo
 
 [![Watch Demo](https://img.youtube.com/vi/q1gdQnROxeQ/maxresdefault.jpg)](https://youtu.be/q1gdQnROxeQ)
 
